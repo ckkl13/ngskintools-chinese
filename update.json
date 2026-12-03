@@ -1,7 +1,7 @@
 {
-    "build":  8,
-    "latestVersion":  "2.4.0-cn.8",
+    "build":  9,
+    "latestVersion":  "2.4.0-cn.9",
     "dateReleased":  "2026-12-03",
     "downloadUrl":  "https://github.com/ckkl13/ngskintools-chinese/raw/refs/heads/main/ngskintools2-chinese.zip",
-    "releaseNotes":  "支持导入指定的骨骼权重到目标模型"
+    "releaseNotes":  "支持导入指定的骨骼权重到目标模型(优化版本兼容问题)"
 }
